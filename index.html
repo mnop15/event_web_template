@@ -1,0 +1,1485 @@
+<!doctype html>
+<html lang="en" class="h-full scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel=icon type=image/svg+xml href="./assets/astro/logo.svg">
+    <title>Web Template</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="./css/output.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/loader.css">
+    <link rel="stylesheet" href="./css/aos.css">
+</head>
+
+
+<body class="bg-white text-white">
+
+    <div id="preloader" class="preloader">
+        <div class="animation-preloader">
+            <div class="txt-loading">
+                <span data-text-preloader="G" class="letters-loading"> G </span>
+                <span data-text-preloader="R" class="letters-loading"> R </span>
+                <span data-text-preloader="O" class="letters-loading"> O </span>
+                <span data-text-preloader="W" class="letters-loading"> W </span>
+                <span data-text-preloader="I" class="letters-loading"> I </span>
+                <span data-text-preloader="T" class="letters-loading"> T </span>
+                <span data-text-preloader="H" class="letters-loading"> H </span>
+            </div>
+        </div>
+    </div>
+
+    <section class="relative overflow-hidden text-white">
+        <div class="absolute inset-0">
+            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full hero-video object-cover z-0">
+                <source src="./assets/videos/14471387_1920_1080_30fps.mp4" type="video/mp4">
+            </video>
+            <img src="./assets/astro/hero_overlay_img.webp"
+                class="absolute inset-0 w-full h-full object-cover opacity-20 z-10 pointer-events-none" alt="">
+            <div class="overlay"></div>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/30 to-transparent"></div>
+        <nav class="relative z-10 flex items-center justify-between px-6 lg:px-16 py-4 fixed top-0 left-0 z-50
+         w-full bg-white/5 backdrop-blur-sm border-b border-white/40 lg:top-2 lg:left-1/2 lg:-translate-x-1/2
+         lg:w-[95%] lg:rounded-full lg:border lg:shadow-xl">
+            <div class="overflow-hidden">
+                <img src="./assets/astro/dark-nav.D04baECX_Z4S8E9.svg" alt="Velocity Logo"
+                    class="max-w-[120px] h-auto object-contain">
+            </div>
+            <ul class="hidden md:flex gap-8 text-sm text-gray-300">
+                <li>
+                    <a href="#about_us" class="hover:text-white transition">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="#our_partners" class="hover:text-white transition">
+                        Partners
+                    </a>
+                </li>
+                <li>
+                    <a href="#meet_speakers" class="hover:text-white transition">
+                        Speakers
+                    </a>
+                </li>
+                <li>
+                    <a href="#our_awards" class="hover:text-white transition">
+                        Awards
+                    </a>
+                </li>
+                <li>
+                    <a href="#pricing_card" class="hover:text-white transition">
+                        Pricing
+                    </a>
+                </li>
+                <li>
+                    <a href="#reserve_your_seat" class="hover:text-white transition">
+                        Register
+                    </a>
+                </li>
+            </ul>
+            <div class="">
+                <a href="#reserve_your_seat">
+                    <button class="px-5 py-2 rounded-full bg-amber-500 hover:bg-amber-600 text-sm font-semibold">
+                        Register
+                    </button>
+                </a>
+            </div>
+        </nav>
+        <div class="relative z-10 flex items-center px-6 lg:px-16 py-16" data-aos="fade-up" data-aos-duration="1000"
+            data-aos-once="true">
+            <div class="max-w-xl">
+                <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 mb-5">
+                    <i class="fa-solid fa-shield-halved text-orange-500"></i>
+                    Travel securely
+                </span>
+
+                <h1 class="text-4xl lg:text-3xl font-extrabold leading-tight mb-5">
+                    <span class="text-orange-500">Safety</span> Tips for <br>
+                    Jungle Travel
+                </h1>
+
+                <p class="text-gray-300 mb-8">
+                    Explore the wild with confidence using essential jungle safety guidance.
+                </p>
+
+                <!--<div class="flex gap-4">
+                    <a href="#reserve_your_seat">
+                        <div class="button-borders-2">
+                            <button class="primary-button-2 inline-flex items-center gap-2">
+                                <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                BUTTON
+                            </button>
+                        </div>
+                    </a>
+                </div>-->
+                <div id="countdown" class="grid grid-cols-4 gap-3 max-w-md mx-auto lg:mx-0 pt-12">
+                    <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-4 text-center">
+                        <p id="days" class="text-3xl font-extrabold">00</p>
+                        <span class="text-sm text-gray-300 break-words">Days</span>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-4 text-center">
+                        <p id="hours" class="text-3xl font-extrabold">00</p>
+                        <span class="text-sm text-gray-300 break-words">Hours</span>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-4 text-center">
+                        <p id="minutes" class="text-3xl font-extrabold">00</p>
+                        <span class="text-sm text-gray-300 break-words">Minutes</span>
+                    </div>
+                    <div class="bg-white/5 backdrop-blur-md border border-white/15 rounded-2xl p-4 text-center">
+                        <p id="seconds" class="text-3xl font-extrabold">00</p>
+                        <span class="text-sm text-gray-300 break-words">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="hero-marquee bg-white/5 backdrop-blur-md border-b border-white/15">
+        <div class="marquee-content">
+            <strong> The 2nd Visionaries L&D Conclave & Awards 2026 is a premier platform for L&D and HR professionals
+                to gather insights from industry
+                experts. It offers a valuable opportunity to explore modern practices and strategies to navigate the
+                evolving world of workplace learning.
+                Through meaningful interactions with experts and practitioners, attendees will be empowered to elevate
+                their skills and drive innovation
+                in organizational development.</strong>
+        </div>
+    </div>
+
+    <section class="py-16 bg-transparent relative w-full min-h-screen z-[2]">
+        <div class="absolute w-full h-full bg-cover bg-center opacity-15 bg-fixed top-0 left-0 z-[3]"
+            style="background-image: url('./assets/astro/bg-pattern-img.jpg');">
+        </div>
+        <div class="mx-auto max-w-7xl px-6 xl:px-12 lg:px-10 relative z-[10]">
+            <div id="our_partners" class="py-16 text-center">
+                <h2 class="text-4xl font-extrabold text-black mb-14" data-aos="fade-down" data-aos-duration="1000"
+                    data-aos-once="true">
+                    Our <span
+                        class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                        Partners
+                    </span>
+                </h2>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-10">
+                    Platinum Partners
+                </h3>
+                <div class="flex flex-wrap justify-center gap-3" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-once="true">
+                    <div class="w-full max-w-xs flex items-center justify-center">
+                        <img src="./assets/astro/people-metrics.DJUaJjzw_ZT6zkQ.webp" class="h-12 object-contain" />
+                    </div>
+                </div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-10 pt-10">
+                    Gold Partners
+                </h3>
+                <div class="flex flex-wrap justify-center gap-5" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-once="true">
+                    <div class="w-full max-w-xs flex items-center justify-center">
+                        <img src="./assets/astro/people-metrics.DJUaJjzw_ZT6zkQ.webp" class="h-12 object-contain" />
+                    </div>
+                    <div class="w-full max-w-xs flex items-center justify-center">
+                        <img src="./assets/astro/people-metrics.DJUaJjzw_ZT6zkQ.webp" class="h-12 object-contain" />
+                    </div>
+                </div>
+                <h3 class="text-2xl font-semibold text-gray-800 mb-10 pt-10">
+                    Silver Partners
+                </h3>
+                <div class="flex flex-wrap justify-center gap-15" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-once="true">
+                    <div class="max-w-xs flex items-center justify-center">
+                        <img src="./assets/astro/people-metrics.DJUaJjzw_ZT6zkQ.webp" class="h-12 object-contain" />
+                    </div>
+                    <div class="max-w-xs flex items-center justify-center">
+                        <img src="./assets/astro/people-metrics.DJUaJjzw_ZT6zkQ.webp" class="h-12 object-contain" />
+                    </div>
+                    <div class="max-w-xs flex items-center justify-center">
+                        <img src="./assets/astro/people-metrics.DJUaJjzw_ZT6zkQ.webp" class="h-12 object-contain" />
+                    </div>
+                </div>
+            </div>
+            <div id="about_us" class="flex flex-col gap-12 py-16">
+                <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+                    <div class="order-1 lg:order-1 h-full" data-aos="flip-left" data-aos-duration="1000"
+                        data-aos-once="true">
+                        <img src="./assets/astro/about_img.webp"
+                            class="w-full h-full object-fit-cover box-shade-2 rounded-2xl transition-all duration-300">
+                    </div>
+                    <div class="order-2 lg:order-2" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
+                        <h3 class="text-4xl lg:text-4xl font-black mb-6 text-gray-900 relative z-10 tracking-tight">
+                            Lorem <span
+                                class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 animate-pulse drop-shadow-lg">
+                                ipsum
+                            </span>
+                        </h3>
+                        <p
+                            class="text-md lg:text-md text-gray-700 mb-4 leading-relaxed relative z-10 stagger-1 letter-spacing">
+                            Over time, <strong>Learning & Development (L&D)</strong> has experienced significant
+                            transformation, driven by
+                            emerging technologies and modern
+                            behavioural learning methodologies. The digital business environment has redefined how
+                            organizations approach employee training
+                            and capability-building. Tools like artificial intelligence, virtual reality, and data
+                            analytics
+                            are now being used to create personalized
+                            learning experiences, provide real-time feedback, and boost engagement and
+                            effectiveness.
+                        </p>
+                        <p
+                            class="text-md lg:text-md text-gray-700 mb-8 leading-relaxed relative z-10 stagger-1 letter-spacing">
+                            In the digital age, L&D professionals are increasingly incorporating these advanced
+                            tools to
+                            design agile learning programs tailored to
+                            the needs of a modern, diverse workforce. This approach not only improves learning
+                            results
+                            but
+                            also positions L&D as a key enabler of
+                            organizational growth and adaptability in fast-changing business landscapes.</p>
+                        <div class="flex flex-col sm:flex-row gap-4 relative z-10 stagger-3">
+                            <a href="#reserve_your_seat">
+                                <div class="button-borders">
+                                    <button class="primary-button inline-flex items-center gap-2">
+                                        <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                        BUTTON
+                                    </button>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="py-16">
+                <div class="text-center mb-10" data-aos="fade-down" data-aos-duration="1000" data-aos-once="true">
+                    <h2 class="font-extrabold text-4xl text-slate-900 mb-3">
+                        Who Should <span
+                            class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                            Attend?
+                        </span>
+                    </h2>
+                    <p class="text-gray-600 text-sm max-w-4xl mx-auto">
+                        CXO, Director, VP, Head, GM, Manager, Specialist of
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4 break-words" data-aos="fade-up"
+                    data-aos-duration="1000" data-aos-once="true">
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Logistics</h3>
+                    </div>
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Supply Chain</h3>
+                    </div>
+
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-boxes-stacked"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Distribution</h3>
+                    </div>
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Operations</h3>
+                    </div>
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-warehouse"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Warehousing</h3>
+                    </div>
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-truck"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Transportation</h3>
+                    </div>
+
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-file-invoice-dollar"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Procurement</h3>
+                    </div>
+
+                    <div
+                        class="group flex items-center border-1 border-gray-200 gap-4 bg-black rounded-xl p-4 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                        <div
+                            class="w-10 h-10 flex items-center justify-center rounded-full bg-[#ffffff] text-[#a45e00] group-hover:bg-[#1c71a8] group-hover:text-white transition">
+                            <i class="fa-solid fa-clipboard-list"></i>
+                        </div>
+                        <h3 class="font-semibold text-white">Inventory Management</h3>
+                    </div>
+                </div>
+            </div>
+            <div id="meet_speakers" class="py-16">
+                <div class="text-center mb-10" data-aos="fade-down" data-aos-duration="1000" data-aos-once="true">
+                    <h2 class="font-extrabold text-4xl text-slate-900 mb-3">
+                        Meet the <span
+                            class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                            Speakers
+                        </span>
+                    </h2>
+                    <p class="text-gray-600 text-sm max-w-4xl mx-auto">
+                        Join an inspiring lineup of thought leaders and industry professionals
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div
+                        class="speaker-card relative border border-gray-200 rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5 transition">
+                        <div class="relative flex-shrink-0">
+                            <div class="w-28 h-28 rounded-xl bg-cover bg-center p-1"
+                                style="background-image:url('./assets/astro/card-header.jpg')">
+                                <img src="./assets/astro/dummy.png"
+                                    class="w-full h-full object-cover rounded-lg border border-white shadow-sm">
+                            </div>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h3 class="font-semibold text-gray-800 text-base flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-user text-xs"></i>
+                                </span>
+                                John Doe
+                            </h3>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </span>
+                                Senior Architect
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-building text-xs"></i>
+                                </span>
+                                ABC Design Studio
+                            </p>
+                        </div>
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="absolute -bottom-2 -right-2 inline-flex items-center justify-center w-9 h-9 text-white bg-black rounded-full hover:bg-blue-600 hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="speaker-card relative border border-gray-200 rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5 transition">
+                        <div class="relative flex-shrink-0">
+                            <div class="w-28 h-28 rounded-xl bg-cover bg-center p-1"
+                                style="background-image:url('./assets/astro/card-header.jpg')">
+                                <img src="./assets/astro/dummy.png"
+                                    class="w-full h-full object-cover rounded-lg border border-white shadow-sm">
+                            </div>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h3 class="font-semibold text-gray-800 text-base flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-user text-xs"></i>
+                                </span>
+                                John Doe
+                            </h3>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </span>
+                                Senior Architect
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-building text-xs"></i>
+                                </span>
+                                ABC Design Studio
+                            </p>
+                        </div>
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="absolute -bottom-2 -right-2 inline-flex items-center justify-center w-9 h-9 text-white bg-black rounded-full hover:bg-blue-600 hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="speaker-card relative border border-gray-200 rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5 transition">
+                        <div class="relative flex-shrink-0">
+                            <div class="w-28 h-28 rounded-xl bg-cover bg-center p-1"
+                                style="background-image:url('./assets/astro/card-header.jpg')">
+                                <img src="./assets/astro/dummy.png"
+                                    class="w-full h-full object-cover rounded-lg border border-white shadow-sm">
+                            </div>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h3 class="font-semibold text-gray-800 text-base flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-user text-xs"></i>
+                                </span>
+                                John Doe
+                            </h3>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </span>
+                                Senior Architect
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-building text-xs"></i>
+                                </span>
+                                ABC Design Studio
+                            </p>
+                        </div>
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="absolute -bottom-2 -right-2 inline-flex items-center justify-center w-9 h-9 text-white bg-black rounded-full hover:bg-blue-600 hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="speaker-card relative border border-gray-200 rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5 transition">
+                        <div class="relative flex-shrink-0">
+                            <div class="w-28 h-28 rounded-xl bg-cover bg-center p-1"
+                                style="background-image:url('./assets/astro/card-header.jpg')">
+                                <img src="./assets/astro/dummy.png"
+                                    class="w-full h-full object-cover rounded-lg border border-white shadow-sm">
+                            </div>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h3 class="font-semibold text-gray-800 text-base flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-user text-xs"></i>
+                                </span>
+                                John Doe
+                            </h3>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </span>
+                                Senior Architect
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-building text-xs"></i>
+                                </span>
+                                ABC Design Studio
+                            </p>
+                        </div>
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="absolute -bottom-2 -right-2 inline-flex items-center justify-center w-9 h-9 text-white bg-black rounded-full hover:bg-blue-600 hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="speaker-card relative border border-gray-200 rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5 transition">
+                        <div class="relative flex-shrink-0">
+                            <div class="w-28 h-28 rounded-xl bg-cover bg-center p-1"
+                                style="background-image:url('./assets/astro/card-header.jpg')">
+                                <img src="./assets/astro/dummy.png"
+                                    class="w-full h-full object-cover rounded-lg border border-white shadow-sm">
+                            </div>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h3 class="font-semibold text-gray-800 text-base flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-user text-xs"></i>
+                                </span>
+                                John Doe
+                            </h3>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </span>
+                                Senior Architect
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-building text-xs"></i>
+                                </span>
+                                ABC Design Studio
+                            </p>
+                        </div>
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="absolute -bottom-2 -right-2 inline-flex items-center justify-center w-9 h-9 text-white bg-black rounded-full hover:bg-blue-600 hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                    </div>
+                    <div
+                        class="speaker-card relative border border-gray-200 rounded-xl p-5 flex flex-col sm:flex-row items-center gap-5 transition">
+                        <div class="relative flex-shrink-0">
+                            <div class="w-28 h-28 rounded-xl bg-cover bg-center p-1"
+                                style="background-image:url('./assets/astro/card-header.jpg')">
+                                <img src="./assets/astro/dummy.png"
+                                    class="w-full h-full object-cover rounded-lg border border-white shadow-sm">
+                            </div>
+                        </div>
+                        <div class="text-center sm:text-left">
+                            <h3 class="font-semibold text-gray-800 text-base flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-user text-xs"></i>
+                                </span>
+                                John Doe
+                            </h3>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-briefcase text-xs"></i>
+                                </span>
+                                Senior Architect
+                            </p>
+                            <p class="text-sm text-gray-500 mt-1 flex items-center gap-2">
+                                <span
+                                    class="w-6 h-6 flex items-center justify-center rounded-md bg-white text-[#005ba4]">
+                                    <i class="fa-solid fa-building text-xs"></i>
+                                </span>
+                                ABC Design Studio
+                            </p>
+                        </div>
+                        <a href="https://linkedin.com/in/username" target="_blank"
+                            class="absolute -bottom-2 -right-2 inline-flex items-center justify-center w-9 h-9 text-white bg-black rounded-full hover:bg-blue-600 hover:text-white transition">
+                            <i class="fa-brands fa-linkedin-in text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="our_awards" class="py-16 bg-transparent relative w-full">
+        <div class="absolute w-full h-full bg-cover bg-center bg-fixed top-0 left-0 z-[1]"
+            style="background-image: url('./assets/astro/award_bg_img.jpeg');">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-black via-black/40 via-transparent to-transparent z-[2]">
+        </div>
+        <div class="w-full lg:w-[60%] px-6 xl:px-12 lg:px-10 relative z-[10]">
+            <div class="py-16">
+                <div class="text-center mb-12" data-aos="fade-down" data-aos-duration="1000" data-aos-once="true">
+                    <h2 class="font-extrabold text-4xl text-white mb-3">
+                        Award <span
+                            class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                            Categories
+                        </span>
+                    </h2>
+                    <p class="text-gray-300 font-semibold text-sm max-w-4xl mx-auto">
+                        Nominate for the Awards 2026 and seize the opportunity to gain
+                        recognition for your team's and organization's outstanding achievements from industry leaders,
+                        and elevate your brand's prestige. Submit your nomination now and be part of an event that
+                        honours the best in the field.
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-2 p-4" data-aos="flip-right"
+                        data-aos-duration="1000" data-aos-once="true">
+                        <div class="col-span-2 text-center mb-4">
+                            <h2 class="font-extrabold text-4xl text-white">
+                                <span
+                                    class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                                    Organisational
+                                </span> Categories
+                            </h2>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-2 p-4 rounded-xl"
+                        data-aos="flip-left" data-aos-duration="1000" data-aos-once="true">
+                        <div class="col-span-2 text-center mb-3">
+                            <h2 class="font-extrabold text-4xl text-white">
+                                <span
+                                    class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                                    Individual
+                                </span> Categories
+                            </h2>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+                        <div
+                            class="award-strip backdrop-blur flex gap-2 sm:flex-row items-center bg-transparent shadow-lg rounded overflow-hidden p-2">
+                            <div class="w-15 h-16 flex-shrink-0">
+                                <img src="./assets/astro/award_img-removebg-preview.png"
+                                    class="w-full h-full object-contain">
+                            </div>
+                            <div class="p-2">
+                                <h3 class="text-md font-semibold text-white">
+                                    Excellence in Design Award 2025
+                                </h3>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="text-center mt-6" data-aos="flip-left" data-aos-duration="1000" data-aos-once="true">
+                    <a href="#Lnd_reserve_your_seat">
+                        <button class="btn">
+                            <i class="fa-solid fa-trophy text-xl text-black"></i>
+                            Nominate now
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-transparent relative w-full min-h-screen z-[2]">
+        <div class="absolute w-full h-full bg-cover bg-center opacity-10 bg-fixed top-0 left-0 z-[3]"
+            style="background-image: url('./assets/astro/body-bg_img.avif');">
+        </div>
+        <div class="mx-auto max-w-7xl px-6 xl:px-12 lg:px-10 relative z-[10]">
+            <div class="py-16">
+                <div class="grid lg:grid-cols-2 gap-6 items-center">
+                    <div>
+                        <span class="text-sm tracking-widest text-gray-500 uppercase">Who We Are</span>
+                        <h2 class="text-4xl font-bold text-gray-800 mt-4 leading-tight">
+                            Unleashing Potential with Creative Strategy
+                        </h2>
+                        <p class="text-gray-600 mt-4">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                            tempor incididunt ut labore et dolore magna aliqua.
+                        </p>
+                        <ul class="mt-6 space-y-4 text-gray-700">
+                            <li class="flex items-start gap-3">
+                                <span
+                                    class="flex items-center justify-center w-6 h-6 rounded-full border border-teal-500 text-teal-500 text-sm">✓</span>
+                                Ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span
+                                    class="flex items-center justify-center w-6 h-6 rounded-full border border-teal-500 text-teal-500 text-sm">✓</span>
+                                Duis aute irure dolor in reprehenderit in voluptate velit.
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span
+                                    class="flex items-center justify-center w-6 h-6 rounded-full border border-teal-500 text-teal-500 text-sm">✓</span>
+                                Ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                            </li>
+                        </ul>
+                        <div class="mt-8">
+                            <a href="#reserve_your_seat">
+                                <div class="button-borders">
+                                    <button class="primary-button inline-flex items-center gap-2">
+                                        <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                        BUTTON
+                                    </button>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2 bg-white/20 border-1 border-gray-300 p-4 rounded-xl box-shade">
+                        <div class="col-span-1 row-span-2">
+                            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72"
+                                class="rounded-xl object-cover w-full h-full">
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978"
+                                class="rounded-xl object-cover w-full h-full">
+                        </div>
+                        <div>
+                            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+                                class="rounded-xl object-cover w-full h-full">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="py-16">
+                <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 md:grid-rows-2 gap-6">
+
+                    <div class="md:col-span-2 rounded-xl p-8 text-white bg-gradient-to-r from-purple-600 to-indigo-500">
+                        <h3 class="text-lg font-semibold mb-4">
+                            I received a job offer mid-course, and the subjects I learned were current.
+                        </h3>
+                        <p class="text-sm text-white/90">
+                            The curriculum felt very relevant and aligned with real industry work. Completing the
+                            program helped me grow quickly and confidently step into a better role.
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl p-8 text-white bg-slate-600">
+                        <h3 class="text-lg font-semibold mb-4">
+                            The team was very supportive and kept me motivated
+                        </h3>
+                        <p class="text-sm text-white/90">
+                            Starting from scratch was intimidating, but the structured lessons and guidance helped me
+                            progress faster than expected.
+                        </p>
+                    </div>
+
+                    <div class="md:row-span-2 rounded-xl p-8 bg-white shadow-xl">
+                        <h3 class="text-lg font-semibold mb-4 text-gray-800">
+                            Such a life-changing experience
+                        </h3>
+                        <p class="text-sm text-gray-600">
+                            The course gave me confidence and practical experience. I was able to apply what I learned
+                            directly in real projects and improve my career prospects.
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl overflow-hidden">
+                        <img src="./assets/astro/speaker_bg_img.webp" class="w-full h-full object-cover">
+                    </div>
+                    <div class="rounded-xl p-8 bg-white shadow-xl">
+                        <h3 class="text-lg font-semibold mb-4 text-gray-800">
+                            An overall wonderful and rewarding experience
+                        </h3>
+                        <p class="text-sm text-gray-600">
+                            The learning environment was great and the lessons were well structured. Every module added
+                            something valuable.
+                        </p>
+                    </div>
+                    <div class="md:col-span-2 rounded-xl p-8 text-white bg-slate-900">
+                        <h3 class="text-lg font-semibold mb-4">
+                            Awesome teaching support from mentors
+                        </h3>
+                        <p class="text-sm text-white/80">
+                            The mentors were extremely helpful and pushed me to improve constantly. Their feedback made
+                            a huge difference in my learning journey.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="py-16">
+                <div class="overflow-hidden">
+                    <div id="testimonialSlider" class="flex transition-transform duration-700">
+                        <div class="w-full md:w-1/2 lg:w-1/2 flex-shrink-0 p-4">
+                            <div class="bg-white rounded-xl p-6 h-full border border-gray-100">
+                                <div class="flex flex-col items-start gap-4">
+                                    <div
+                                        class="w-12 h-12 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-600 text-xl">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-gray-800">
+                                            Sustainable Architecture
+                                        </h4>
+                                        <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                            Explore innovative approaches to environmentally responsible
+                                            building design and the integration of sustainable materials
+                                            in modern architecture.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 lg:w-1/2 flex-shrink-0 p-4">
+                            <div class="bg-white rounded-xl p-6 h-full border border-gray-100">
+                                <div class="flex flex-col items-start gap-4">
+                                    <div
+                                        class="w-12 h-12 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-600 text-xl">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-gray-800">
+                                            Sustainable Architecture
+                                        </h4>
+                                        <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                            Explore innovative approaches to environmentally responsible
+                                            building design and the integration of sustainable materials
+                                            in modern architecture.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 lg:w-1/2 flex-shrink-0 p-4">
+                            <div class="bg-white rounded-xl p-6 h-full border border-gray-100">
+                                <div class="flex flex-col items-start gap-4">
+                                    <div
+                                        class="w-12 h-12 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-600 text-xl">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-gray-800">
+                                            Sustainable Architecture
+                                        </h4>
+                                        <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                            Explore innovative approaches to environmentally responsible
+                                            building design and the integration of sustainable materials
+                                            in modern architecture.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="w-full md:w-1/2 lg:w-1/2 flex-shrink-0 p-4">
+                            <div class="bg-white rounded-xl p-6 h-full border border-gray-100">
+                                <div class="flex flex-col items-start gap-4">
+                                    <div
+                                        class="w-12 h-12 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-600 text-xl">
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-lg font-semibold text-gray-800">
+                                            Sustainable Architecture
+                                        </h4>
+                                        <p class="text-gray-600 text-sm mt-2 leading-relaxed">
+                                            Explore innovative approaches to environmentally responsible
+                                            building design and the integration of sustainable materials
+                                            in modern architecture.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="pricing_card" class="py-16">
+                <div class="text-center mb-16" data-aos="fade-down" data-aos-duration="1000" data-aos-once="true">
+                    <h2 class="font-extrabold text-4xl text-white mb-3">
+                        <span
+                            class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                            Pricing
+                        </span>
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6" data-aos="fade-up"
+                    data-aos-duration="1000" data-aos-once="true">
+                    <div class="flex items-center justify-center mt-6">
+                        <div class="w-full max-w-sm p-4 rounded-xl pricing-bg">
+                            <div class="relative bg-white rounded-xl px-6 pt-20 pb-10 text-center shadow-inner">
+                                <div class="absolute left-1/2 -top-8 -translate-x-1/2">
+                                    <div
+                                        class="w-30 h-15 rounded-xl bg-black border-4 border-[#21ffe5] flex items-center justify-center shadow-xl">
+                                        <span class="text-md text-white">Standard Investment</span>
+                                    </div>
+                                </div>
+                                <p class="uppercase py-2 tracking-widest text-gray-500 font-semibold text-sm pt-2">
+                                    Registration Fees
+                                </p>
+                                <div class="w-20 h-1 bg-[#ff6700] mx-auto mb-3 rounded"></div>
+                                <h2 class="uppercase text-2xl text-gray-700 font-extrabold pt-4 py-2" data-aos="fade-up"
+                                    data-aos-duration="1000" data-aos-once="true">
+                                    ₹ 15,000+ <br><span class="text-xl">GST</span>
+                                </h2>
+                                <a href="#reserve_your_seat" class="flex justify-center mt-4">
+                                    <div class="button-borders">
+                                        <button class="primary-button inline-flex items-center gap-2">
+                                            <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                            BUTTON
+                                        </button>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center mt-6">
+                        <div class="w-full max-w-sm p-4 rounded-xl pricing-bg">
+                            <div class="relative bg-white rounded-xl px-6 pt-20 pb-10 text-center shadow-inner">
+                                <div class="absolute left-1/2 -top-8 -translate-x-1/2">
+                                    <div
+                                        class="w-30 h-15 rounded-xl bg-black border-4 border-[#21ffe5] flex items-center justify-center shadow-xl">
+                                        <span class="text-md text-white">1st <br>
+                                            Early Bird</span>
+                                    </div>
+                                </div>
+                                <p class="uppercase py-2 tracking-widest text-gray-500 font-semibold text-sm pt-2">
+                                    Registration Fees
+                                </p>
+                                <div class="w-20 h-1 bg-[#ff6700] mx-auto mb-3 rounded"></div>
+                                <h2 class="uppercase text-2xl text-gray-700 font-extrabold pt-4 py-2" data-aos="fade-up"
+                                    data-aos-duration="1000" data-aos-once="true">
+                                    ₹ 10,000+ <br><span class="text-xl">GST</span>
+                                </h2>
+                                <a href="#reserve_your_seat" class="flex justify-center mt-4">
+                                    <div class="button-borders">
+                                        <button class="primary-button inline-flex items-center gap-2">
+                                            <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                            BUTTON
+                                        </button>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center mt-6">
+                        <div class="w-full max-w-sm p-4 rounded-xl pricing-bg">
+                            <div class="relative bg-white rounded-xl px-6 pt-20 pb-10 text-center shadow-inner">
+
+                                <div class="absolute left-1/2 -top-8 -translate-x-1/2">
+                                    <div
+                                        class="w-30 h-15 rounded-xl bg-black border-4 border-[#21ffe5] flex items-center justify-center shadow-xl">
+                                        <span class="text-md text-white">2nd <br>Early Bird</span>
+                                    </div>
+                                </div>
+                                <p class="uppercase py-2 tracking-widest text-gray-500 font-semibold text-sm pt-2">
+                                    Registration Fees
+                                </p>
+                                <div class="w-20 h-1 bg-[#ff6700] mx-auto mb-3 rounded"></div>
+                                <h2 class="uppercase text-2xl text-gray-700 font-extrabold pt-4 py-2" data-aos="fade-up"
+                                    data-aos-duration="1000" data-aos-once="true">
+                                    ₹ 12,500+ <br><span class="text-xl">GST</span>
+                                </h2>
+                                <a href="#reserve_your_seat" class="flex justify-center mt-4">
+                                    <div class="button-borders">
+                                        <button class="primary-button inline-flex items-center gap-2">
+                                            <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                            BUTTON
+                                        </button>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-center mt-6">
+                        <div class="w-full max-w-sm p-4 rounded-xl pricing-bg">
+                            <div class="relative bg-white rounded-xl px-6 pt-20 pb-10 text-center shadow-inner">
+                                <div class="absolute left-1/2 -top-8 -translate-x-1/2">
+                                    <div
+                                        class="w-30 h-15 rounded-xl bg-black border-4 border-[#21ffe5] flex items-center justify-center shadow-xl">
+                                        <span class="text-md text-white">Awards Nomination</span>
+                                    </div>
+                                </div>
+                                <p class="uppercase py-2 tracking-widest text-gray-500 font-semibold text-xs pt-2">
+                                    Registration Fee Depends on Award Category
+                                </p>
+                                <div class="w-10 h-0.5 bg-[#ff6700] mx-auto mb-4 rounded"></div>
+                                <h2 class="uppercase text-sm text-gray-700 font-extrabold mb-4" data-aos="fade-up"
+                                    data-aos-duration="1000" data-aos-once="true">
+                                    ₹ (Category-wise) <br><span class="text-xl">+ GST</span>
+                                </h2>
+                                <a href="#reserve_your_seat" class="flex justify-center mt-5">
+                                    <div class="button-borders">
+                                        <button class="primary-button inline-flex items-center gap-2">
+                                            <i class="fa-solid fa-microphone-lines text-2xl"></i>
+                                            BUTTON
+                                        </button>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="reserve_your_seat" class="py-16">
+                <div class="text-center mb-12">
+                    <h2 class="font-extrabold text-4xl text-black mb-3">
+                        Register <span
+                            class="gradient-text bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-400 to-blue-600 drop-shadow-lg">
+                            Now
+                        </span>
+                    </h2>
+                    <p class="text-gray-700 font-semibold text-sm max-w-4xl mx-auto">
+                        For inquiries or general communication,
+                        please complete the contact form below.
+                    </p>
+                </div>
+                <div class="border-1 border-gray-300 rounded-xl grid md:grid-cols-2 gap-2 items-stretch min-h-full">
+                    <div class="order-1 lg:order-1 relative" data-aos="fade-right" data-aos-duration="1000"
+                        data-aos-once="true">
+                        <img src="./assets/astro/regis_nw.jpeg" class="w-full h-full rounded-xl object-cover" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/60 to-transparent rounded-xl flex flex-col justify-end p-6 sm:p-8">
+                            <div class="space-y-4">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-calendar-days text-cyan-400 text-xl"></i>
+                                    <div>
+                                        <p class="text-white font-semibold">Date: <span
+                                                class="text-white font-light">TBD</span></p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-location-dot text-cyan-400 text-xl"></i>
+                                    <div>
+                                        <p class="text-white font-semibold">Location: <span
+                                                class="text-white font-light">Delhi</span></p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-clock text-cyan-400 text-xl"></i>
+                                    <div>
+                                        <p class="text-white font-semibold">Time: <span
+                                                class="text-white font-light">TBD</span></p>
+                                    </div>
+                                </div>
+                                <div class="border-t border-white/20 pt-4 mt-4 flex flex-col gap-8">
+                                    <p class="text-gray-300 text-start text-sm mb-3 font-semibold">Contact Us</p>
+                                    <div class="space-y-2">
+                                        <a href="mailto:shishir@growithbusinessmedia.com"
+                                            class="flex items-center gap-4 text-white hover:text-cyan-200 transition text-sm">
+                                            <i class="fa-solid fa-envelope text-lg text-cyan-300"></i>
+                                            shishir@growithbusinessmedia.com
+                                        </a>
+                                        <a href="tel:+919137585073"
+                                            class="flex items-center gap-4 text-white hover:text-cyan-200 transition text-sm">
+                                            <i class="fa-solid fa-phone text-lg text-cyan-300"></i>
+                                            +91 91375 85073
+                                        </a>
+                                    </div>
+                                    <div class="space-y-2">
+                                        <a href="mailto:hr@growithbusinessmedia.com"
+                                            class="flex items-center gap-4 text-white hover:text-cyan-200 transition text-sm">
+                                            <i class="fa-solid fa-envelope text-lg text-cyan-300"></i>
+                                            hr@growithbusinessmedia.com
+                                        </a>
+                                        <a href="tel:+919987269002"
+                                            class="flex items-center gap-4 text-white hover:text-cyan-200 transition text-sm">
+                                            <i class="fa-solid fa-phone text-lg text-cyan-300"></i>
+                                            +91 99872 69002
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full order-2 lg:order-2 max-w-2xl bg-white/70 p-6" data-aos="fade-up"
+                        data-aos-duration="1000" data-aos-once="true">
+                        <form action="./mail/register.php" method="POST" class="space-y-3">
+                            <div>
+                                <input type="text" name="firstName" placeholder="First Name" required
+                                    class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-blue-400 focus:outline-none placeholder-gray-400 transition">
+                            </div>
+                            <div>
+                                <input type="text" name="lastName" placeholder="Last Name" required
+                                    class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-blue-400 focus:outline-none placeholder-gray-400 transition">
+                            </div>
+                            <div>
+                                <input type="text" name="company" placeholder="Company Name"
+                                    class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-green-400 focus:outline-none placeholder-gray-400 transition">
+                            </div>
+                            <div>
+                                <input type="text" name="designation" placeholder="Designation"
+                                    class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-green-400 focus:outline-none placeholder-gray-400 transition">
+                            </div>
+                            <div>
+                                <input type="tel" name="phone" placeholder="Phone Number" required
+                                    class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-purple-400 focus:outline-none placeholder-gray-400 transition">
+                            </div>
+                            <div>
+                                <input type="email" name="officialEmail" placeholder="Official Email" required
+                                    class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-purple-400 focus:outline-none placeholder-gray-400 transition">
+                            </div>
+
+                            <select name="award_category" required
+                                class="w-full p-3 text-gray-600 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none">
+                                <option value="" disabled selected>Select Award Category</option>
+                                <optgroup class="text-black font-bold" label="No Award">
+                                    <option value="No Award">No Award</option>
+                                </optgroup>
+                                <optgroup class="text-black font-bold" label="Organizational Awards">
+                                    <option value="Best Employee Training Program">Best Employee Training Program
+                                    </option>
+                                    <option value="Best Initiative in Leadership Development">Best Initiative in
+                                        Leadership Development</option>
+                                    <option value="Innovation in Learning Technology">Innovation in Learning Technology
+                                    </option>
+                                    <option value="Best Use of Blended Learning">Best Use of Blended Learning</option>
+                                    <option value="Excellence in Talent Development">Excellence in Talent Development
+                                    </option>
+                                    <option value="Outstanding Learning Professional">Outstanding Learning Professional
+                                    </option>
+                                    <option value="Best Consulting/Mentoring Program">Best Consulting/Mentoring Program
+                                    </option>
+                                    <option value="Excellence in Learning Analytics">Excellence in Learning Analytics
+                                    </option>
+                                    <option value="Most Innovative L&D Initiative">Most Innovative L&D Initiative
+                                    </option>
+                                    <option value="Excellence in Continuous Learning">Excellence in Continuous Learning
+                                    </option>
+                                    <option value="Best Mobile Learning Program">Best Mobile Learning Program</option>
+                                    <option value="Excellence in Employee Engagement">Excellence in Employee Engagement
+                                    </option>
+                                    <option value="Championing Diversity and Inclusion Program">Championing Diversity
+                                        and Inclusion Program</option>
+                                    <option value="Top HR Tech Implementation">Top HR Tech Implementation</option>
+                                    <option value="Best Talent Management Strategy">Best Talent Management Strategy
+                                    </option>
+                                    <option value="Excellence in Workforce Planning">Excellence in Workforce Planning
+                                    </option>
+                                    <option value="Best Employee Wellbeing Initiative">Best Employee Wellbeing
+                                        Initiative</option>
+                                    <option value="Best HR Transformation Program">Best HR Transformation Program
+                                    </option>
+                                    <option value="Best Learning Platform of the Year">Best Learning Platform of the
+                                        Year</option>
+                                    <option value="Outstanding Learning Culture">Outstanding Learning Culture</option>
+                                    <option value="Outstanding HR Team">Outstanding HR Team</option>
+                                    <option value="Best L&D Strategy">Best L&D Strategy</option>
+                                    <option value="Top Company in Upskilling">Top Company in Upskilling</option>
+                                    <option value="Best Coaching Program">Best Coaching Program</option>
+                                    <option value="Best Onboarding Program">Best Onboarding Program</option>
+                                </optgroup>
+                                <optgroup class="text-black font-bold" label="Individual Awards">
+                                    <option value="Chief Learning Officer of the Year">Chief Learning Officer of the
+                                        Year</option>
+                                    <option value="Best L&D Leader of the Year">Best L&D Leader of the Year</option>
+                                    <option value="L&D Champion of the Year">L&D Champion of the Year</option>
+                                    <option value="L&D Personality of the Year">L&D Personality of the Year</option>
+                                    <option value="Rising Star in Learning & Development">Rising Star in Learning &
+                                        Development</option>
+                                    <option value="Woman L&D Leader of the Year">Woman L&D Leader of the Year</option>
+                                    <option value="Talent Management Leader of the Year">Talent Management Leader of the
+                                        Year</option>
+                                    <option value="Employee Engagement Leader of the Year">Employee Engagement Leader of
+                                        the Year</option>
+                                    <option value="Action Coach Leader of the Year">Action Coach Leader of the Year
+                                    </option>
+                                    <option value="People & Culture Leader of the Year">People & Culture Leader of the
+                                        Year</option>
+                                    <option value="HR Tech Leader of the Year">HR Tech Leader of the Year</option>
+                                    <option value="DEI Leader of the Year">DEI Leader of the Year</option>
+                                    <option value="Best Trainer of the Year">Best Trainer of the Year</option>
+                                    <option value="CHRO of the Year">CHRO of the Year</option>
+                                </optgroup>
+                            </select>
+
+                            <textarea name="message" rows="2" placeholder="Message"
+                                class="w-full p-4 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gradient-to-r focus:ring-yellow-400 focus:outline-none placeholder-gray-400 transition"></textarea>
+
+                            <button type="submit" class="btn mt-2" data-aos="flip-left" data-aos-duration="1000"
+                                data-aos-once="true">
+                                <i class="fa-solid fa-paper-plane text-xl text-black"></i>
+                                Submit
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        const slider = document.getElementById("testimonialSlider")
+        let index = 0
+        function getVisibleCards() {
+            if (window.innerWidth >= 1024) return 2
+            return 1
+        }
+        function slide() {
+            const visible = getVisibleCards()
+            const total = slider.children.length
+            index++
+
+            if (index > total - visible) index = 0
+
+            const move = (100 / visible) * index
+            slider.style.transform = `translateX(-${move}%)`
+        }
+        setInterval(slide, 4000)
+    </script>
+    <footer class="footer">
+        <img src="./assets/astro/footer_bg_img.avif" alt=img class="absolute inset-0 w-full h-full object-cover z-0">
+        <div class="footer_overlay"></div>
+        <div class="footer-top-shape"></div>
+        <div class="mx-auto max-w-6xl footer-content relative z-10">
+            <div class="footer-section" data-aos="fade-up" data-aos-duration="1000" data-aos-once="true">
+                <div class="flex flex-col justify-start items-start mb-8 gap-2">
+                    <img src="./assets/astro/Shiva_icon.webp" alt="Shiva Logo" class="h-10 sm:h-12">
+                    <img src="./assets/astro/dark-nav.D04baECX_Z4S8E9.svg" alt="Dark Nav Logo" class="h-8 sm:h-8">
+                </div>
+
+                <div class="mb-6">
+                    <p class="text-md text-gray-300 sm:text-base leading-relaxed">
+                        <strong class="text-amber-300">GroWith</strong> is committed
+                        to delivering high-value conferences, forums, and bespoke business events that empower
+                        decision-makers, ignite conversations, and foster transformative partnerships across
+                        industries.
+                        Built on the pillars of <strong class="text-white">integrity, transparency, creativity, and
+                            execution.</strong>
+                    </p>
+                </div>
+
+                <div class="flex justify-start space-x-4 sm:space-x-4 mb-8">
+                    <a href="https://www.facebook.com/profile.php?id=61577394844552&sk=photos"
+                        class="text-md text-gray-300 transition-transform duration-300 ease-in-out hover:scale-110">
+                        <img src="./assets/astro/facebook.webp" alt="Facebook" class="h-6 w-6 sm:h-7 sm:w-7">
+                    </a>
+                    <a href="https://www.linkedin.com/company/growith-business/"
+                        class="text-md text-gray-300 transition-transform duration-300 ease-in-out hover:scale-110">
+                        <img src="./assets/astro/linkedin.webp" alt="LinkedIn" class="h-6 w-6 sm:h-7 sm:w-7">
+                    </a>
+                    <a href="https://www.instagram.com/growith_media/"
+                        class="text-md text-gray-300 transition-transform duration-300 ease-in-out hover:scale-110">
+                        <img src="./assets/astro/instagram.webp" alt="Instagram" class="h-6 w-6 sm:h-7 sm:w-7">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section quick-links" data-aos="fade-right" data-aos-duration="1000" data-aos-once="true">
+                <h3>Quick Links</h3>
+                <div class="footer-links-address pt-2">
+                    <ul class="grid grid-cols-2 gap-x-4 gap-y-1 links-list custom-bullets">
+                        <li><a href="index.html" class="text-gray-300 hover:text-indigo-500 transition">Home</a>
+                        </li>
+                        <li><a href="#about_us" class="text-gray-300 hover:text-indigo-500 transition">About</a>
+                        </li>
+                        <li><a href="#our_partners" class="text-gray-300 hover:text-indigo-500 transition">Partners</a>
+                        </li>
+                        <li><a href="#meet_speakers" class="text-gray-300 hover:text-indigo-500 transition">Speakers</a>
+                        </li>
+                        <li><a href="#our_awards" class="text-gray-300 hover:text-indigo-500 transition">Awards</a>
+                        </li>
+                        <li><a href="#pricing_card" class="text-gray-300 hover:text-indigo-500 transition">Pricing</a>
+                        </li>
+                        <li><a href="#reserve_your_seat"
+                                class="text-gray-300 hover:text-indigo-500 transition">Register</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-address mt-4">
+                    <p class="pt-2 space-y-1">
+                    <div class="flex flex-col gap-2 key-ind-icon">
+                        <h4>Contact Us</h4>
+                        <div>
+                            <p><i class="fas fa-envelope text-lg text-yellow-400 px-2"></i>
+                                <a target="_blank" href="mailto:shishir@growithbusinessmedia.com"
+                                    class="hover:text-yellow-400 text-md text-gray-300">
+                                    shishir@growithbusinessmedia.com
+                                </a>
+                            </p>
+                            <p><i class="fas fa-phone text-lg text-yellow-400 px-2"></i>
+                                <a href="tel:+919137585073" class="hover:text-yellow-400 text-md text-gray-300">
+                                    +91 9137585073
+                                </a>
+                            </p>
+                        </div>
+                        <div>
+                            <p><i class="fas fa-envelope text-lg text-yellow-400 px-2"></i>
+                                <a target="_blank" href="mailto:hr@growithbusinessmedia.com"
+                                    class="hover:text-yellow-400 text-md text-gray-300">
+                                    hr@growithbusinessmedia.com
+                                </a>
+                            </p>
+                            <p><i class="fas fa-phone text-lg text-yellow-400 px-2"></i>
+                                <a href="tel:+919987269002" target="_blank"
+                                    class="hover:text-yellow-400 text-md text-gray-300">
+                                    +91 99872 69002
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div
+            class="border-t border-white/50 bg-black py-4 text-center text-md text-gray-300 relative z-10 letter-spacing">
+            <p>© Copyright | <a href="/index.html">GroWith</a> Pvt Ltd 2026.</p>
+        </div>
+    </footer>
+    <button id="backToTop"
+        class="hidden fixed bottom-10 right-3 bg-white text-black border border-gray-400 w-8 h-8 flex items-center justify-center rounded-full shadow-md hover:bg-cyan-400 hover:shadow-lg transition z-50"
+        aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+            class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+    <script>
+        const eventDate = new Date("April 30, 2026 10:00:00").getTime()
+
+        const timer = setInterval(function () {
+
+            const now = new Date().getTime()
+            const distance = eventDate - now
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24))
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000)
+
+            document.getElementById("days").innerText = days
+            document.getElementById("hours").innerText = hours
+            document.getElementById("minutes").innerText = minutes
+            document.getElementById("seconds").innerText = seconds
+
+            if (distance < 0) {
+                clearInterval(timer)
+                document.getElementById("countdown").innerHTML = "Event Started!"
+            }
+
+        }, 1000)
+
+        document.addEventListener("DOMContentLoaded", function () {
+            AOS.init({
+                once: true,
+                disable: 'mobile',
+                duration: 500,
+                easing: 'ease-out-cubic',
+                mirror: false,
+                offset: 80
+            });
+        });
+    </script>
+    <script src="./js/script.js"></script>
+    <script src="./js/aos.js"></script>
+</body>
+
+</html>
